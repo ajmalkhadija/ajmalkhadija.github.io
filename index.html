@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Khadija Ajmal's portfolio in artificial intelligence, machine learning and computer systems engineering.">
+  <meta name="theme-color" content="#10213d">
+  <title>Khadija Ajmal | AI & Machine Learning Portfolio</title>
+  <style>
+    :root {
+      --navy: #10213d;
+      --navy-deep: #0a172b;
+      --blue: #315b91;
+      --blue-soft: #eaf0f8;
+      --ink: #17243a;
+      --muted: #617087;
+      --line: #dce4ee;
+      --white: #ffffff;
+      --paper: #f7f9fc;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: 0 auto; }
+    .nav { position: sticky; top: 0; z-index: 10; background: rgba(10,23,43,.97); color: white; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .nav-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: .04em; }
+    .brand span { color: #a9c6eb; }
+    .nav-links { display: flex; align-items: center; gap: 27px; font-size: .9rem; color: #e0e8f3; }
+    .nav-links a:hover { color: white; text-decoration: underline; text-underline-offset: 6px; }
+    .hero { background: linear-gradient(120deg, var(--navy-deep), var(--navy) 65%, #1b3a63); color: white; padding: 104px 0 96px; }
+    .eyebrow { color: #a9c6eb; text-transform: uppercase; letter-spacing: .17em; font-size: .76rem; font-weight: 750; }
+    h1 { max-width: 790px; margin: 16px 0 18px; font-size: clamp(2.65rem, 7vw, 5rem); line-height: 1.04; letter-spacing: -.055em; }
+    .hero p { max-width: 690px; color: #d7e1ef; font-size: clamp(1rem, 2vw, 1.16rem); margin: 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border-radius: 7px; font-weight: 700; font-size: .92rem; transition: transform .2s, background .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-light { background: white; color: var(--navy); }
+    .btn-outline { border: 1px solid #9bb4d4; color: white; }
+    section { padding: 78px 0; }
+    .section-head { margin-bottom: 30px; }
+    .section-head .eyebrow { color: var(--blue); }
+    h2 { color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.45rem); line-height: 1.15; letter-spacing: -.035em; margin: 9px 0 10px; }
+    .lead { color: var(--muted); max-width: 720px; margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: start; }
+    .info-panel { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 25px; }
+    .info-panel h3 { margin: 0 0 8px; color: var(--navy); font-size: 1.05rem; }
+    .info-panel p { color: var(--muted); margin: 0; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+    .project { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; min-height: 270px; }
+    .project-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+    .project-number { color: var(--blue); font-size: .78rem; font-weight: 800; letter-spacing: .12em; }
+    .status { background: var(--blue-soft); color: var(--blue); padding: 5px 9px; border-radius: 30px; font-size: .72rem; font-weight: 750; white-space: nowrap; }
+    .project h3 { margin: 0 0 9px; color: var(--navy); font-size: 1.35rem; }
+    .project p { color: var(--muted); margin: 0 0 17px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
+    .tags span { background: #f1f4f8; color: #42536b; border: 1px solid #e2e8f0; padding: 5px 9px; border-radius: 5px; font-size: .76rem; }
+    .skills { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+    .skill { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+    .skill h3 { margin: 0 0 5px; color: var(--navy); font-size: 1rem; }
+    .skill p { color: var(--muted); font-size: .9rem; margin: 0; }
+    .education { background: white; border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 9px; padding: 23px 25px; }
+    .education h3 { color: var(--navy); margin: 0 0 5px; }
+    .education p { color: var(--muted); margin: 0; }
+    .contact { background: var(--navy); color: white; text-align: center; }
+    .contact h2 { color: white; }
+    .contact p { color: #d5e0ee; max-width: 600px; margin: 0 auto 24px; }
+    .contact .eyebrow { color: #a9c6eb; }
+    footer { background: var(--navy-deep); color: #c7d3e2; padding: 22px 0; font-size: .85rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    @media (max-width: 720px) {
+      .nav-inner { align-items: flex-start; flex-direction: column; padding: 16px 0; gap: 12px; }
+      .nav-links { gap: 17px; flex-wrap: wrap; font-size: .82rem; }
+      .hero { padding: 76px 0 72px; }
+      section { padding: 60px 0; }
+      .about-grid, .project-grid { grid-template-columns: 1fr; gap: 16px; }
+      .skills { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+    @media (max-width: 420px) { .wrap { width: min(100% - 30px, var(--max)); } .skills { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">KA<span>.</span></a>
+      <div class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">Computer Systems Engineering · Artificial Intelligence</div>
+        <h1>Khadija Ajmal</h1>
+        <p>I’m a Computer Systems Engineering student at Brunel University London, interested in building intelligent systems through machine learning, language technologies and human-centred AI.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="#projects">Explore my projects</a>
+          <a class="btn btn-outline" href="https://github.com/ajmalkhadija" target="_blank" rel="noopener noreferrer">Visit my GitHub ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">About</div><h2>Curiosity meets engineering.</h2></div>
+        <div class="about-grid">
+          <div>
+            <p class="lead">I’m interested in how intelligent technologies can understand information, recognise patterns and help people solve practical problems. My interests include machine learning, natural language processing, computer vision and conversational AI.</p>
+            <p class="lead" style="margin-top:16px">I enjoy the connection between computing and language: how systems can interpret images, text and human requests, then turn that information into useful outcomes.</p>
+          </div>
+          <div class="info-panel">
+            <h3>What I’m exploring</h3>
+            <p>Machine learning · Natural Language Processing · Computer Vision · Edge AI · Conversational AI</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" style="background:#eef2f7">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p class="lead">A selection of work and technical areas I’m developing. Project status is shown clearly so that work in progress is not presented as finished.</p></div>
+        <div class="project-grid">
+          <article class="project">
+            <div class="project-top"><span class="project-number">PROJECT 01</span><span class="status">In development</span></div>
+            <h3>ESSENCE AI BakeSense</h3>
+            <p>An edge-AI project exploring baked-good recognition and doneness assessment. The system is being developed around a Raspberry Pi camera setup and a touchscreen interface. An early model reached approximately 83% validation accuracy in initial testing; this is a preliminary result that will be reassessed as the dataset and evaluation improve.</p>
+            <div class="tags"><span>Python</span><span>TensorFlow / Keras</span><span>MobileNetV2</span><span>Computer Vision</span><span>Raspberry Pi</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="project-number">PROJECT 02</span><span class="status">Planned exploration</span></div>
+            <h3>Conversational AI & NLP</h3>
+            <p>An area I’m exploring: designing a conversational assistant that can interpret customer questions, identify intent and help organise enquiries. This will be added as a project once a working prototype is built and evaluated.</p>
+            <div class="tags"><span>Natural Language Processing</span><span>Conversational AI</span><span>Intent recognition</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Technical focus</div><h2>Skills & interests</h2><p class="lead">A growing toolkit, with current learning interests kept separate from hands-on project technologies.</p></div>
+        <div class="skills">
+          <div class="skill"><h3>Python</h3><p>Programming for machine-learning development.</p></div>
+          <div class="skill"><h3>TensorFlow / Keras</h3><p>Building and training neural-network models.</p></div>
+          <div class="skill"><h3>MobileNetV2</h3><p>Transfer learning for image classification.</p></div>
+          <div class="skill"><h3>Computer Vision</h3><p>Image recognition and visual classification.</p></div>
+          <div class="skill"><h3>Edge AI</h3><p>Exploring machine learning on Raspberry Pi devices.</p></div>
+          <div class="skill"><h3>NLP</h3><p>Current learning interest: language, meaning and conversational systems.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" style="background:#eef2f7">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Education</div><h2>Academic background</h2></div>
+        <div class="education">
+          <h3>Brunel University London</h3>
+          <p>Computer Systems Engineering · Artificial Intelligence Systems</p>
+          <p>Final-year undergraduate student · Expected graduation: 2027</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">Contact</div>
+        <h2>Let’s connect.</h2>
+        <p>I’m interested in AI, machine learning and opportunities to keep learning through practical projects and collaboration.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn btn-light" href="https://github.com/ajmalkhadija" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+          <!-- Add your LinkedIn URL and professional email here when ready. -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Khadija Ajmal</span><span>Designed with a focus on AI, learning and thoughtful engineering.</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
